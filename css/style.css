@@ -1,0 +1,957 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+html{
+    scroll-behavior: smooth;
+    transition: all 60.0s;
+    scroll time: 1000ms;
+}
+
+/* nav1 --------------------- */ 
+.nav1{
+    background-color: #d9d9d959;
+    padding: 15px 0;
+}
+
+.nav1 .nav1-in{
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav1 .nav1-in .left i{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+.nav1 .nav1-in .left i:hover{
+  color: #f16821;
+}
+
+.nav1 .nav1-in .right p{
+    display: inline;
+    margin: 0 10px;
+}
+
+.nav1 .nav1-in .right i{
+    color: #f16821;
+}
+
+/* nav2 --------------------- */
+.nav2{
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+        background-color: white;
+}
+
+.nav2 a{
+    text-decoration: none;
+    color: black;
+}
+
+.nav2 a:hover{
+    color: #f16821;
+}
+
+.nav2 .nav2-in{
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav2 .nav2-in .right li{
+    display: inline-block;
+    padding: 0 20px;
+    text-transform: capitalize;
+}
+
+.nav2 .nav2-in .right .active{
+    color: #f16821;
+}
+
+.nav2 .nav2-in .right li:hover{
+    color: #e68b5e;
+}
+
+/* Slider-------------------------------- */
+.slider{
+    background-image: url('../images/girl.jpg');
+    background-position: -282px -92px;
+    color: white;
+    padding: 170px 0;
+}
+
+.slider h1{
+    font-size: 80px;
+}
+
+.slider .text{
+    width: 50%;
+}
+
+.slider p{
+    font-size: 20px;
+    margin: 20px 0;
+
+}
+
+.slider button{
+    padding: 10px 25px;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+.slider .btn1{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.slider .btn1:hover{
+    background-color: white;
+    color: black;
+}
+
+.slider .btn2{
+    background-color: white;
+    border: 2px solid white;
+    color: black;
+}
+
+.slider .btn2:hover{
+    background-color: transparent;
+    color: white;
+}
+
+/* Products----------------------------- */
+.products{
+    margin: 50px 0;
+}
+.products .text{
+    text-align: center;
+    width: 40%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+.products .text h4, .products .text p{
+    color: #8f8f8fcf;
+    line-height: 25px;
+}
+
+.products .text h4{
+    text-transform: uppercase;
+}
+
+
+.products .text h2{
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.products .product-in{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+   
+}
+
+.products .product-in .box1{
+    width: 32%;
+    text-align: center;
+     margin-bottom: 30px;
+}
+
+.products .product-in .box1 p{
+    margin: 10px 0;
+    width: 80%;
+    margin: 10px auto;
+    color: #8f8f8f;
+
+}
+
+.products .product-in img{
+    width: 100%;
+    max-width: 500px;
+}
+
+.products .product-in .box1 .image{
+    overflow: hidden;
+   
+}
+
+.products .product-in .box1:hover img{
+    transform: scale(1.2);
+    transition: all 1s;
+    outline: 4px solid orangered;
+    outline-offset: -60px;
+}
+
+
+.products .product-in .box1 h4{
+    font-size: 20px;
+    margin: 20px 0 0;
+}
+
+.products .product-in .box1 button{
+    padding: 6px 15px;
+    text-transform: uppercase;
+    margin: 10px 4px 0;
+}
+
+.products .product-in .box1 .btn1{
+    background-color: black;
+    border: 2px solid black;
+    color: white;
+}
+
+.products .product-in .box1 .btn1:hover{
+    background-color: transparent;
+    color: black;
+}
+
+.products .product-in .box1 .btn2{
+    background-color: transparent;
+    border: 2px solid black;
+    color: black;
+}
+
+.products .product-in .box1 .btn2:hover{
+    background-color: black;
+    color: white;
+}
+
+
+
+
+/* .red{
+    background-color:red;
+    width: 200px;
+    height: 200px;
+}
+
+.red:hover{
+    transform: rotate(50deg); 
+     transform: scale(1.2);
+     transform: skew(-20deg);
+
+
+
+    transition: all 1s;
+} */
+
+
+/* email---------------------------- */
+.slider1{
+    background-image: url('../images/girl.jpg');
+    background-position: -150px -370px;
+
+}
+
+.slider1 .text{
+    text-align: center;
+    color: white;
+    padding: 150px 0;
+     width: 60%;
+    margin: auto;
+   
+}
+
+.slider1 .text h4{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.slider1 .text p{
+    font-size: 19px;
+    
+}
+
+.slider1 .text input{
+    padding: 10px 280px 10px 0px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 16px;
+    
+
+}
+
+.slider1 .text button{
+    padding: 10px 15px;
+    text-transform: uppercase;
+    margin: 10px 4px 0;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    font-size: 16px;
+}
+
+
+/* featured----------------------------- */
+
+.featured .text{
+    text-align: center;
+    width: 40%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+.featured .text h4, .featured .text p{
+    color: #8f8f8fcf;
+    line-height: 25px;
+}
+
+.featured .text h4{
+    text-transform: uppercase;
+    margin-top: 60px;
+}
+
+
+.featured .text h2{
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.featured .box1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.featured .box1 .image img{
+    width: 100%;
+    max-width: 700px;
+}
+
+.featured .box1 .image, .featured .box1 .textbox{
+    width: 40%;
+}
+
+.featured .box1 .textbox{
+    position: relative;
+}
+
+.featured .box1 .textbox .back{
+    position: absolute;
+    top: 0;
+    color: #d8dde2;
+    z-index: -1;
+    font-size: 90px;
+}
+
+
+
+
+.featured .box1 .textbox h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+ 
+.featured .box1 .textbox p{
+    color: #8f8f8f;
+    line-height: 25px;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.featured .box1 .textbox h6{
+    font-size: 18px;
+
+}
+
+.featured .box1 .textbox .btn1{
+    background-color: white;
+    border: 2px solid black;
+    color: black;
+    padding: 7px 19px;
+}
+
+.featured .box1 .textbox .btn2{
+    background-color: black;
+    border: 2px solid black;
+    color: white;
+    padding: 7px 19px;
+}
+
+.featured .box1 .textbox .btn1:hover{
+    background-color: black;
+    color:white;
+}
+
+.featured .box1 .textbox .btn2:hover{
+    background-color: white;
+    color: black;   
+}
+
+/* About------------------------------------ */
+.About{
+        margin-top: 90px;
+     
+}
+.About .About-in{
+    display: flex;
+    justify-content: space-between;
+}
+.About .About-in .left{
+    width: 60%;
+    position: relative;
+}
+
+.About .About-in .left .text{
+    background-color: #46ddb0;
+    color: white;
+    position: absolute;
+    bottom: -10px;
+    right: -30px;
+    padding: 20px;
+}
+
+.About .About-in .left .text h1{
+    font-size: 50px;
+}
+
+.About .About-in .left .text p{
+    font-size: 17px;
+    text-transform: uppercase;
+}
+
+.About .About-in .left img{
+    width: 100%;
+    max-width: 800px;
+}
+
+.About .About-in .right{
+    width: 20%;
+    margin: auto;
+
+}
+
+.About .About-in .right h3{
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    color: #adb5bd
+}
+
+.About .About-in .right h1{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.About .About-in .right p{
+    font-size: 17px;
+    color: #8f8f8f;
+    line-height: 25px;
+    margin-bottom: 10px;
+}
+
+.About .About-in .right button{
+    padding: 10px 15px;
+    text-transform: uppercase;
+    margin: 10px 4px 0;
+    background-color: black;
+    border: 2px solid black;
+    color: white;
+    font-size: 13px;
+}
+
+.About .About-in .right button:hover{
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+}
+
+/* Leadership---------------------------------- */
+.leadership{
+    margin-top: 100px;
+}
+
+.leadership .text{
+    text-align: center;
+    width: 40%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+.leadership .text h5{
+    color: #8f8f8fcf;
+    text-transform: uppercase;
+    font-size: 15px;
+    
+}
+
+.leadership .text h2{
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.leadership .leadership-in{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.leadership .leadership-in .box1{
+    width: 30%;
+    text-align:center;
+    margin-bottom: 30px;
+}
+
+.leadership .leadership-in .box1 img{
+    width: 100%;
+    max-width: 500px;
+}
+
+.leadership .leadership-in .box1 h3{
+    font-size: 20px;
+    margin-top: 15px;
+    color: #646464;
+}
+
+.leadership .leadership-in .box1 h5{
+    color: #d4cece;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.leadership .leadership-in .box1 p{
+    color: #8f8f8f;
+    line-height: 25px;
+    margin-top: 10px;
+    font-size: 15px;
+    width: 85%;
+    margin: 10px auto;
+}
+
+.leadership .leadership-in .box1 i{
+    background-color: #777;
+    color: white;
+    padding: 7px;
+    border-radius: 50%;
+    margin: 10px 2px;
+}
+
+.leadership .leadership-in .box1 i:hover{
+    background-color: black;
+    color: white;
+}
+
+/* specials-------------------------------------------- */
+.special{
+    background-image: url('../images/girl.jpg');
+    background-position: -200px -30px;
+}
+
+.special .text{
+    text-align: center;
+    color: white;
+    padding: 150px 0;
+     width: 60%;
+    margin: auto;
+}
+
+.special .text h4{
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: #d8dde2;
+    text-transform: uppercase;
+}
+   
+.special .text h2{
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.special .text p{
+    font-size: 19px;
+    margin-bottom: 30px;
+    width: 80%;
+    margin: auto;
+}
+
+.special .text button{
+    padding: 10px 25px;
+    text-transform: uppercase;
+    margin-top: 30px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    font-size: 16px;
+}
+
+.special .text button:hover{
+    background-color: white;
+    color: black;
+}
+
+/* services--------------------------------------- */
+.services .text{
+    text-align: center;
+    width: 40%;
+    margin: auto;
+    margin-top: 60px;
+}
+
+.services .text h4{
+    color: #adb5bd;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.services .text h2{
+    font-size: 38px;
+    margin-bottom: 20px;
+   
+}
+
+
+.services .services-in .box1{
+    width: 30%;
+  
+}
+
+.services .services-in {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.services .services-in .box1 h4{
+    font-size: 20px;
+  
+      margin: auto;
+      text-align: center;
+  
+}
+
+.services .services-in .box1 p{
+    color: #8f8f8f;
+    line-height: 25px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    width: 70%;
+    margin: 10px auto;
+    text-align: center;
+}
+
+.services .services-in .box1 h6{
+    font-size: 15px;
+    color: #f16821;
+    text-align: center;
+}
+
+.services .services-in .box1 i{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-size: 40px;
+    margin-top: 20px;
+   color:#f16821 
+   
+}
+
+
+/* testimonals------------------------------------ */
+.testimonals .text{
+    text-align: center;
+    width: 40%;
+    margin: auto;
+    margin-top: 100px;
+
+}
+
+.testimonals .text h4{
+    color: #adb5bd;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.testimonals .text h2{
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.testimonals .text p{
+   font-size: 17px;
+   color: #8f8f8f;
+    line-height: 25px;
+    width: 90%;
+    margin: 10px auto;
+}
+
+.testimonals .text h5{
+font-size: 15px;
+margin-top: 20px;
+}
+
+.testimonals .text img{
+    width: 50%;
+    max-width: 500px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+/* Blog--------------------------------------- */
+.blog .text{
+    text-align: center;
+    width: 40%;
+    margin: auto;
+    margin-top: 130px;
+}
+
+.blog .text h4{
+    color: #adb5bd;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.blog .text h2{
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+.blog .blog-in{
+  
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+.blog .blog-in .box1{
+    width: 32%;
+  
+}
+
+.blog .blog-in img{
+    width: 100%;
+    max-width: 500px;
+}
+
+.blog .blog-in h4{
+    font-size: 20px;
+    margin: 20px 0 0;
+    width: 80%;
+}
+
+.blog .blog-in ul{
+    display: flex;
+    justify-content: space-between;
+    margin:  0 10px ;
+    width: 60%;
+}
+
+.blog .blog-in li{
+    font-size: 14px;
+    color: #b3b3b3;
+    margin: 10px 0 15px 0;
+}
+
+.blog .blog-in .orange{
+    color: #f16821;
+}
+
+.blog .blog-in p{
+    color: #8f8f8f;
+    line-height: 25px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    width: 80%;
+}
+
+.blog .blog-in h5{
+    font-size: 15px;
+    color: #f16821;;
+}
+
+.blog .blog-in h5:hover{
+    color: #e68b5e;
+}
+
+/* contact----------------------------------------- */
+.contact{
+    background-color: #f1f0f0;
+   
+    margin: 100px 0;
+    padding: 50px 0;
+}
+
+.contact .text{
+ text-align: center;
+}
+
+
+.contact .text h4{
+    color: #adb5bd;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.contact .text h2{
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+.contact .contact-in{
+    background-color: white;
+    width: 45%;
+    margin: auto;
+    padding: 30px;
+}
+
+.contact .contact-in h3{
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.contact .contact-in .firstname{
+    width: 48%;
+}
+
+.contact .contact-in input{
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+
+
+.contact .contact-in .mainname{
+    display: flex;
+    justify-content: space-between;
+}
+
+.contact .contact-in textarea{
+    width: 100%;
+    height: 200px;
+    padding: 5px;
+}
+
+.contact .contact-in button{
+    padding: 10px 15px;
+    text-transform: uppercase;
+    margin: 10px 4px 0;
+    background-color: black;
+    border: 2px solid black;
+    color: white;
+    font-size: 13px;
+}
+
+.contact .contact-in button:hover{
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+}
+
+
+/* reviews------------------------------ */
+.reviews .review-in{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.reviews .review-in .about{
+    width: 24%;
+}
+
+.reviews .review-in h4{
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.reviews .review-in p{
+    color: #737373;
+    line-height: 25px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    width: 80%;
+}
+
+.reviews .review-in .links ul{
+    list-style: none;
+    line-height: 35px;
+    color: #737373;
+}
+
+
+.reviews .review-in .follow .icon i{
+    background-color: white;
+    color: #737373;
+    padding: 5px 20px 0 0;
+    border-radius: 50%;
+}
+
+.reviews .review-in .featured{
+    width: 24%;
+}
+
+.reviews .review-in .featured img{
+    width: 100%;
+    max-width: 500px;
+}
+
+.reviews .review-in .featured h5{
+    font-size: 19px;
+     margin-top: 10px;
+}
+
+.reviews .review-in .featured p{
+    font-size: 15px;
+    margin-top: 10px;
+    color: black;
+}
+
+.reviews .review-in .featured button{
+    padding: 10px 15px;
+    text-transform: uppercase;
+    margin: 10px 4px 0;
+    background-color: black;
+    border: 2px solid black;
+    color: white;
+    font-size: 13px;
+}
+
+.reviews .review-in .featured button:hover{
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+}
+
+.reviews h6{
+    color: #737373;
+    font-size: 15px;
+    text-align: center;
+    margin: 180px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
